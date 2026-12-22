@@ -1,0 +1,14 @@
+# Build artifacts & cache Arduino / editor
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# Editor & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
